@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atukwatsetrustee-dotcom.github.io/Portfolio-/sitemap.xml
