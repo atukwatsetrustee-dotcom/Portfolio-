@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ATUKWATSE SAMUEL TRUSTEE | Web Designer, ICT Specialist & Author</title>
+  <meta name="theme-color" content="#05070f" />
+  <meta name="author" content="Atukwatse Samuel Trustee" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Atukwatse Samuel Trustee | Web Designer, ICT Specialist &amp; Author" />
+  <meta property="og:description" content="Websites, app interface modification, spreadsheets, documents and published books." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Atukwatse Samuel Trustee","jobTitle":"Web Designer, ICT Specialist and Author","telephone":"+256700125237","sameAs":["https://instagram.com/atukwatse_trustee"]}</script>
   <meta name="description" content="Official portfolio of Atukwatse Samuel Trustee — Professional Web Designer, ICT & Data Specialist (Standard High School Zana), and Internet Archive Book Author." />
 
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
@@ -62,7 +68,7 @@
       inset: 0;
       z-index: -1;
       overflow: hidden;
-      background: radial-gradient(circle at 50% 0%, #0e1630 0%, #05070f 75%);
+      background: radial-gradient(circle at 50% 0%, rgba(14, 22, 48, .62) 0%, rgba(5, 7, 15, .82) 75%);
     }
 
     .liquid-orb {
@@ -294,11 +300,104 @@
     #home { animation: none; }
     header .liquid-glass { backdrop-filter: none; -webkit-backdrop-filter: none; background-color: rgba(12,18,38,.94); }
     a, button, summary { -webkit-tap-highlight-color: transparent; }
+
+    /* ==========================================================================
+       PROFESSIONAL POLISH: typography, accessibility, feature card
+       ========================================================================== */
+    html { text-rendering: optimizeLegibility; }
+    h1, h2, h3 { text-wrap: balance; letter-spacing: -0.015em; }
+    p { text-wrap: pretty; }
+    .skip-link { position: fixed; left: 1rem; top: -4rem; z-index: 100; padding: .6rem 1rem; border-radius: 9999px; background: #fff; color: #05070f; font-weight: 600; font-size: .875rem; transition: top .2s; }
+    .skip-link:focus { top: 1rem; }
+    :focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; border-radius: .5rem; }
+    .liquid-glass { border-color: rgba(255, 255, 255, .12); }
+    .section-eyebrow { display: inline-block; margin-bottom: .75rem; padding: .375rem .875rem; border-radius: 9999px; background: rgba(56, 189, 248, .08); border: 1px solid rgba(56, 189, 248, .28); font-size: .75rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #7dd3fc; }
+    .feature-list li { display: flex; gap: .75rem; align-items: flex-start; padding: .95rem 1rem; border-radius: 1rem; background: rgba(255, 255, 255, .04); border: 1px solid rgba(255, 255, 255, .08); }
+    .modal-in { animation: pageIn .25s ease-out; }
+    @media (prefers-reduced-motion: reduce) { .modal-in { animation: none; } }
+
+    /* ==========================================================================
+       SITE PHOTO BACKGROUND + UGANDA-INSPIRED CARD BACKGROUNDS
+       (Photo is set from the portrait in the page by script; see end of file.)
+       ========================================================================== */
+    .site-photo { position: fixed; inset: 0; z-index: -2; background-color: #05070f;
+      background-image: linear-gradient(rgba(5,7,15,.50), rgba(5,7,15,.86)), var(--site-photo, none);
+      background-size: cover; background-position: center top; background-repeat: no-repeat; }
+    .ug-card::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 0; }
+    .ug-card > * { position: relative; z-index: 1; }
+    /* Flag: black, yellow, red diagonal bands */
+    .ug-flag::after { background: linear-gradient(135deg, transparent 62%, rgba(0,0,0,.55) 62% 69%, rgba(252,220,4,.5) 69% 76%, rgba(217,0,28,.5) 76% 83%, rgba(0,0,0,.55) 83% 90%, rgba(252,220,4,.5) 90% 95%, rgba(217,0,28,.5) 95% 100%); }
+    /* Woven basket / mat */
+    .ug-weave::after { background: repeating-linear-gradient(45deg, rgba(217,119,6,.20) 0 6px, transparent 6px 12px), repeating-linear-gradient(-45deg, rgba(252,220,4,.12) 0 6px, transparent 6px 12px); }
+    /* Buganda barkcloth */
+    .ug-bark::after { background: radial-gradient(circle at 18% 28%, rgba(180,83,9,.42), transparent 48%), radial-gradient(circle at 85% 75%, rgba(120,53,15,.5), transparent 52%), repeating-linear-gradient(90deg, rgba(255,255,255,.05) 0 2px, transparent 2px 8px); }
+    /* Lake Victoria ripples */
+    .ug-lake::after { background: repeating-radial-gradient(circle at 50% 130%, transparent 0 16px, rgba(56,189,248,.26) 17px 18px), linear-gradient(180deg, transparent 40%, rgba(13,148,136,.22)); }
+    /* Rwenzori mountains at sunrise */
+    .ug-mountain::after { background: radial-gradient(circle at 85% 12%, rgba(251,191,36,.35), transparent 40%), url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120' preserveAspectRatio='none'><path d='M0 120 L60 55 L100 88 L165 18 L225 92 L285 42 L345 82 L400 58 L400 120Z' fill='rgba(148,163,184,.38)'/><path d='M152 34 L165 18 L178 36 L165 31Z' fill='%23fff' fill-opacity='.7'/><path d='M272 52 L285 42 L297 54 L285 50Z' fill='%23fff' fill-opacity='.6'/></svg>") bottom / 100% 55% no-repeat; }
+    /* Savannah acacia and sun */
+    .ug-savanna::after { background: radial-gradient(circle at 82% 14%, rgba(252,220,4,.38), transparent 38%), url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120'><path d='M100 120 V72 M100 84 L68 62 M100 78 L134 60' stroke='%230b1b12' stroke-width='5' fill='none' stroke-linecap='round'/><ellipse cx='100' cy='50' rx='78' ry='14' fill='%230b2a1a' fill-opacity='.75'/><ellipse cx='62' cy='60' rx='30' ry='8' fill='%230b2a1a' fill-opacity='.7'/><ellipse cx='140' cy='58' rx='30' ry='8' fill='%230b2a1a' fill-opacity='.7'/></svg>") left bottom / 62% auto no-repeat, linear-gradient(180deg, transparent 55%, rgba(217,119,6,.18)); }
+
+    /* ==========================================================================
+       SLOW, GENTLE BACKGROUND MOTION (disabled for reduced-motion users)
+       ========================================================================== */
+    .ug-card { overflow: hidden; }
+    .ug-card:nth-child(even)::after, .ug-card:nth-child(even)::before { animation-delay: -5s; }
+    .site-photo { animation: photoDrift 48s ease-in-out infinite alternate; will-change: transform; }
+    @keyframes photoDrift { from { transform: scale(1); } to { transform: scale(1.07); } }
+
+    .ug-flag::after   { animation: flagPulse 7s ease-in-out infinite alternate; }
+    @keyframes flagPulse { from { opacity: .6; transform: translate(0, 0); } to { opacity: 1; transform: translate(-8px, -8px); } }
+
+    .ug-weave::after  { animation: weaveSlide 36s linear infinite; }
+    @keyframes weaveSlide { from { background-position: 0 0, 0 0; } to { background-position: 34px 0, -34px 0; } }
+
+    .ug-bark::after   { animation: barkDrift 30s linear infinite; }
+    @keyframes barkDrift { from { background-position: 0 0, 0 0, 0 0; } to { background-position: 0 0, 0 0, 16px 0; } }
+
+    .ug-lake::after   { animation: lakeRipple 9s ease-in-out infinite alternate; transform-origin: 50% 100%; }
+    @keyframes lakeRipple { from { transform: scale(1); opacity: .7; } to { transform: scale(1.3); opacity: 1; } }
+
+    .ug-mountain::before, .ug-savanna::before { content: ""; display: block; position: absolute; inset: auto; top: 8%; right: 9%; width: 92px; height: 92px; border-radius: 50%; opacity: 1; pointer-events: none; z-index: 0;
+      background: radial-gradient(circle, rgba(252,220,4,.6), rgba(251,146,60,.25) 45%, transparent 70%); animation: sunRise 10s ease-in-out infinite alternate; }
+    @keyframes sunRise { from { transform: translateY(26px) scale(.85); opacity: .6; } to { transform: translateY(-4px) scale(1.12); opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .site-photo, .ug-card::after, .ug-card::before { animation: none !important; }
+    }
+
+    /* ==========================================================================
+       NAME PILL: large title bar that docks to a compact bottom bar on scroll
+       ========================================================================== */
+    header .brand-avatar { width: 3rem; height: 3rem; }
+    header .brand-title { font-size: 1.15rem; line-height: 1.1; }
+    header .brand-sub { font-size: .65rem; margin-top: .2rem; }
+    @media (min-width: 640px) {
+      header .brand-avatar { width: 3.5rem; height: 3.5rem; }
+      header .brand-title { font-size: 1.65rem; }
+      header .brand-sub { font-size: .8rem; }
+      header nav { padding-top: .85rem; padding-bottom: .85rem; }
+    }
+    header nav { transition: padding .3s ease; }
+    header.nav-swap nav { animation: navSwap .45s cubic-bezier(.22, 1, .36, 1); }
+    @keyframes navSwap { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
+
+    @media (prefers-reduced-motion: reduce) { header.nav-swap nav { animation: none; } }
+
+    header.is-docked { top: auto; bottom: 0; padding: 0 1rem calc(.75rem + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column-reverse; }
+    header.is-docked nav { width: 100%; padding-top: .55rem; padding-bottom: .55rem; }
+    header.is-docked .brand-avatar { width: 2.5rem; height: 2.5rem; }
+    header.is-docked .brand-title { font-size: 1rem; }
+    header.is-docked .brand-sub { font-size: .6rem; margin-top: .1rem; }
+    header.is-docked #mobileDrawer { width: 100%; margin: 0 auto .625rem; max-height: 70vh; overflow-y: auto; }
+    @media (min-width: 640px) { header.is-docked .brand-title { font-size: 1.2rem; } header.is-docked .brand-sub { font-size: .68rem; } }
   </style>
 </head>
 
 <body class="selection:bg-sky-400/30 selection:text-white">
+  <a href="#home" class="skip-link">Skip to content</a>
   <!-- Ambient Liquid Background -->
+  <div class="site-photo" aria-hidden="true"></div>
   <div class="liquid-canvas" aria-hidden="true">
     <div class="liquid-orb orb-1"></div>
     <div class="liquid-orb orb-2"></div>
@@ -310,18 +409,18 @@
        FLOATING LIQUID GLASS NAVIGATION
        ======================================================================== -->
   <header class="fixed top-0 left-0 right-0 z-50 px-4 sm:px-6 pt-4">
-    <nav class="max-w-6xl mx-auto liquid-glass rounded-full px-4 sm:px-6 py-3 flex items-center justify-between">
+    <nav aria-label="Primary" class="max-w-6xl mx-auto liquid-glass rounded-full px-4 sm:px-6 py-3 flex items-center justify-between">
       <!-- Brand Monogram & Name -->
       <a href="#home" class="flex items-center gap-3 group">
-        <img src="data:image/jpeg;base64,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" alt="Atukwatse Samuel Trustee" class="w-10 h-10 shrink-0 rounded-full object-cover border border-white/25 group-hover:scale-105 transition-transform" />
-        <div class="leading-tight">
-          <span class="block font-display font-bold text-xs sm:text-sm tracking-wide text-white">ATUKWATSE</span>
-          <span class="block text-[10px] uppercase tracking-widest text-sky-300/90">Samuel Trustee</span>
+        <img src="data:image/jpeg;base64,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" alt="Atukwatse Samuel Trustee" class="brand-avatar w-10 h-10 shrink-0 rounded-full object-cover border border-white/25 group-hover:scale-105 transition-transform" />
+        <div class="brand-text leading-tight">
+          <span class="brand-title block font-display font-extrabold tracking-wide text-white">ATUKWATSE</span>
+          <span class="brand-sub block uppercase tracking-widest text-sky-300/90">Samuel Trustee</span>
         </div>
       </a>
 
       <!-- Desktop Navigation Links -->
-      <div class="hidden md:flex items-center gap-1 lg:gap-2 text-sm font-medium text-slate-200">
+      <div class="nav-links hidden md:flex items-center gap-1 lg:gap-2 text-sm font-medium text-slate-200">
         <a href="#about" class="px-3.5 py-2 rounded-full hover:bg-white/10 hover:text-white transition">About</a>
         <a href="#skills" class="px-3.5 py-2 rounded-full hover:bg-white/10 hover:text-white transition">Skills & Services</a>
         <a href="#books" class="px-3.5 py-2 rounded-full hover:bg-white/10 hover:text-white transition">Books (3)</a>
@@ -336,7 +435,7 @@
           href="https://wa.me/256700125237?text=Hello%20Atukwatse%20Samuel%20Trustee%2C%20I%20visited%20your%20portfolio%20website%20and%20would%20like%20to%20work%20with%20you."
           target="_blank"
           rel="noopener noreferrer"
-          class="liquid-btn hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-emerald-500/80 to-teal-500/80 border border-emerald-300/40 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-emerald-950/40 hover:from-emerald-400/90 hover:to-teal-400/90"
+          class="nav-cta liquid-btn hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-emerald-500/80 to-teal-500/80 border border-emerald-300/40 text-xs sm:text-sm font-semibold text-white shadow-lg shadow-emerald-950/40 hover:from-emerald-400/90 hover:to-teal-400/90"
         >
           <span class="w-2 h-2 rounded-full bg-white"></span>
           WhatsApp Me
@@ -344,8 +443,8 @@
 
         <button
           id="mobileMenuBtn"
-          aria-label="Toggle Navigation Menu"
-          class="md:hidden p-2.5 rounded-full bg-white/10 border border-white/15 text-white hover:bg-white/20 transition"
+          aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer"
+          class="nav-menu-btn md:hidden p-2.5 rounded-full bg-white/10 border border-white/15 text-white hover:bg-white/20 transition"
         >
           <svg id="menuIconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
@@ -546,9 +645,9 @@
           <!-- Workspace Image with Glass Overlay -->
           <div class="lg:col-span-5">
             <div class="relative rounded-3xl overflow-hidden border border-white/15 shadow-xl aspect-[4/3]">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://stahiza.ac.ug/uploads/cache/w1600/stahiza/x-F8zaWOhWAAA_P-P.webp"
-                alt="Standard High School Zzana signpost and main gate"
+                alt="Standard High School Zana signpost and main gate"
                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
               <div class="absolute inset-0 bg-gradient-to-tr from-[#05070f]/80 via-transparent to-sky-500/10"></div>
@@ -612,7 +711,7 @@
         <!-- Service 1: Professional Website Design -->
         <article class="liquid-glass liquid-glass-interactive rounded-3xl p-7 flex flex-col justify-between reveal">
           <div>
-            <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-400/25 to-indigo-500/25 border border-sky-300/30 flex items-center justify-center text-sky-300 mb-5">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-400/25 to-indigo-500/25 border border-sky-300/30 flex items-center justify-center text-sky-300 mb-5">
               <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
               </svg>
@@ -728,10 +827,23 @@
             <span class="px-2.5 py-1 rounded-lg bg-white/5">E-Book Layout</span>
           </div>
         </article>
-        <article class="liquid-glass liquid-glass-interactive rounded-3xl p-7 sm:p-9 md:col-span-2 lg:col-span-3 reveal">
-          <h3 class="font-display font-bold text-2xl text-white mb-3">App Modification &amp; Interface Redesign</h3>
-          <p class="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">I give apps a nicer, more modern appearance. That includes new colour themes, refreshed icons, tidier layouts, readable text and glass-style effects. I work on your own apps, open-source apps, and others where the owner allows changes.</p>
-          <div class="flex flex-wrap gap-2 pt-4 text-xs text-sky-200"><span class="px-2.5 py-1 rounded-lg bg-white/5">Themes &amp; Colours</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Icons</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Layout Polish</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Dark Mode</span></div>
+        <article id="web-app-modification" class="liquid-glass liquid-glass-interactive rounded-3xl p-7 sm:p-10 md:col-span-2 lg:col-span-3 reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div class="lg:col-span-7">
+              <span class="section-eyebrow">Featured Service</span>
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">Web Building &amp; App Modification</h3>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed">I build clean, responsive websites from scratch and modify existing web and mobile apps so they look modern and are easier to use. Each project starts with a review of what you have today, then moves to a clear plan for colours, icons, layout and readability.</p>
+              <p class="text-sm sm:text-base text-slate-300 leading-relaxed mt-3">I work on your own apps, open-source apps, and apps whose owners allow changes. You see previews along the way, so corrections happen early.</p>
+              <div class="flex flex-wrap gap-2 pt-5 text-xs text-sky-200"><span class="px-2.5 py-1 rounded-lg bg-white/5">Themes &amp; Colours</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Icons</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Layout Polish</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Dark Mode</span><span class="px-2.5 py-1 rounded-lg bg-white/5">Responsive Sites</span></div>
+              <a href="https://wa.me/256700125237?text=Hello%20Atukwatse%2C%20I%20need%20web%20building%20or%20app%20modification." target="_blank" rel="noopener noreferrer" class="liquid-btn inline-flex items-center gap-2 mt-6 px-5 py-3 rounded-2xl bg-gradient-to-r from-sky-500/90 to-indigo-500/90 border border-white/25 text-sm font-semibold text-white">Discuss Your Project <span aria-hidden="true">→</span></a>
+            </div>
+            <ul class="feature-list lg:col-span-5 space-y-3">
+              <li><svg class="w-5 h-5 shrink-0 text-emerald-300 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><p class="font-display font-bold text-sm text-white">Review</p><p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-0.5">A short audit of the current look, spacing and navigation.</p></div></li>
+              <li><svg class="w-5 h-5 shrink-0 text-emerald-300 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><p class="font-display font-bold text-sm text-white">Redesign</p><p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-0.5">New theme, refreshed icons and tidier layouts.</p></div></li>
+              <li><svg class="w-5 h-5 shrink-0 text-emerald-300 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><p class="font-display font-bold text-sm text-white">Responsive check</p><p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-0.5">Tested on phone, tablet and desktop screens.</p></div></li>
+              <li><svg class="w-5 h-5 shrink-0 text-emerald-300 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><div><p class="font-display font-bold text-sm text-white">Handover</p><p class="text-xs sm:text-sm text-slate-300 leading-relaxed mt-0.5">Finished files with a simple note on how to update them.</p></div></li>
+            </ul>
+          </div>
         </article>
       
       </div>
@@ -773,7 +885,7 @@
         <div class="liquid-glass liquid-glass-interactive rounded-[2rem] p-5 flex flex-col justify-between reveal">
           <div>
             <div class="relative rounded-2xl overflow-hidden aspect-[16/11] mb-5 border border-white/15">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=800&q=80"
                 alt="Book Publication Volume I"
                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -818,7 +930,7 @@
         <div class="liquid-glass liquid-glass-interactive rounded-[2rem] p-5 flex flex-col justify-between reveal">
           <div>
             <div class="relative rounded-2xl overflow-hidden aspect-[16/11] mb-5 border border-white/15">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
                 alt="Book Publication Volume II"
                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -863,7 +975,7 @@
         <div class="liquid-glass liquid-glass-interactive rounded-[2rem] p-5 flex flex-col justify-between reveal">
           <div>
             <div class="relative rounded-2xl overflow-hidden aspect-[16/11] mb-5 border border-white/15">
-              <img
+              <img loading="lazy" decoding="async"
                 src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=80"
                 alt="Book Publication Volume III"
                 class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -941,7 +1053,7 @@
         <!-- Project 1 -->
         <div class="project-card liquid-glass liquid-glass-interactive rounded-[2rem] overflow-hidden reveal" data-category="web">
           <div class="relative aspect-[16/9] overflow-hidden">
-            <img
+            <img loading="lazy" decoding="async"
               src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=80"
               alt="Modern Corporate & Brand Website Design"
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -957,7 +1069,7 @@
               Custom responsive websites built with fluid glassmorphism aesthetics, interactive galleries, fast mobile performance, and instant WhatsApp lead capture.
             </p>
             <div class="flex items-center justify-between pt-3 border-t border-white/10">
-              <span class="text-xs text-slate-400">HTML5 • Tailwind • Smooth Motion</span>
+              <span class="text-xs text-slate-300">HTML5 • Tailwind • Smooth Motion</span>
               <a href="https://wa.me/256700125237?text=Hi%20Atukwatse%2C%20I%20want%20a%20professional%20website%20designed." target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-semibold text-sky-300 hover:text-sky-200">
                 Request Website →
               </a>
@@ -968,7 +1080,7 @@
         <!-- Project 2 -->
         <div class="project-card liquid-glass liquid-glass-interactive rounded-[2rem] overflow-hidden reveal" data-category="data">
           <div class="relative aspect-[16/9] overflow-hidden">
-            <img
+            <img loading="lazy" decoding="async"
               src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
               alt="Automated Spreadsheet Analytics and Relational Database"
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -984,7 +1096,7 @@
               Multi-sheet dynamic workbooks and relational database records engineered with lookup formulas, automated summaries, and zero-error reporting.
             </p>
             <div class="flex items-center justify-between pt-3 border-t border-white/10">
-              <span class="text-xs text-slate-400">Spreadsheets • Relational DB • Reports</span>
+              <span class="text-xs text-slate-300">Spreadsheets • Relational DB • Reports</span>
               <a href="https://wa.me/256700125237?text=Hi%20Atukwatse%2C%20I%20need%20help%20with%20a%20spreadsheet%20or%20database%20system." target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-semibold text-emerald-300 hover:text-emerald-200">
                 Inquire Now →
               </a>
@@ -995,7 +1107,7 @@
         <!-- Project 3 -->
         <div class="project-card liquid-glass liquid-glass-interactive rounded-[2rem] overflow-hidden reveal" data-category="docs">
           <div class="relative aspect-[16/9] overflow-hidden">
-            <img
+            <img loading="lazy" decoding="async"
               src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80"
               alt="Editorial Word Processing and Desktop Publications"
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -1011,7 +1123,7 @@
               Publication-ready manuscripts, institutional magazines, certificates, and structured proposals formatted with precision typography and clean margins.
             </p>
             <div class="flex items-center justify-between pt-3 border-t border-white/10">
-              <span class="text-xs text-slate-400">Word Processing • Desktop Publishing</span>
+              <span class="text-xs text-slate-300">Word Processing • Desktop Publishing</span>
               <a href="https://wa.me/256700125237?text=Hi%20Atukwatse%2C%20I%20need%20document%20formatting%20or%20publication%20design." target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-semibold text-purple-300 hover:text-purple-200">
                 Inquire Now →
               </a>
@@ -1022,7 +1134,7 @@
         <!-- Project 4 -->
         <div class="project-card liquid-glass liquid-glass-interactive rounded-[2rem] overflow-hidden reveal" data-category="docs">
           <div class="relative aspect-[16/9] overflow-hidden">
-            <img
+            <img loading="lazy" decoding="async"
               src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80"
               alt="Executive Keynote and Pitch Presentations"
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
@@ -1038,7 +1150,7 @@
               Visually compelling slide presentations combining clear data charts, smooth slide choreography, and persuasive visual hierarchy for conferences and pitches.
             </p>
             <div class="flex items-center justify-between pt-3 border-t border-white/10">
-              <span class="text-xs text-slate-400">Pitch Decks • Visual Charts • Motion</span>
+              <span class="text-xs text-slate-300">Pitch Decks • Visual Charts • Motion</span>
               <a href="https://wa.me/256700125237?text=Hi%20Atukwatse%2C%20I%20would%20like%20a%20professional%20presentation%20created." target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-semibold text-amber-300 hover:text-amber-200">
                 Inquire Now →
               </a>
@@ -1079,7 +1191,7 @@
                     </svg>
                   </div>
                   <div>
-                    <p class="text-xs text-slate-400">Personal Call &amp; WhatsApp</p>
+                    <p class="text-xs text-slate-300">Personal Call &amp; WhatsApp</p>
                     <p class="font-display font-bold text-base text-white">0700125237</p>
                   </div>
                 </a>
@@ -1107,7 +1219,7 @@
                     </svg>
                   </div>
                   <div>
-                    <p class="text-xs text-slate-400">Instagram Handle</p>
+                    <p class="text-xs text-slate-300">Instagram Handle</p>
                     <p class="font-display font-bold text-base text-white">@atukwatse_trustee</p>
                   </div>
                 </div>
@@ -1128,7 +1240,7 @@
                     </svg>
                   </div>
                   <div>
-                    <p class="text-xs text-slate-400">Internet Archive Author</p>
+                    <p class="text-xs text-slate-300">Internet Archive Author</p>
                     <p class="font-display font-bold text-base text-white">3 Published Books</p>
                   </div>
                 </div>
@@ -1163,6 +1275,7 @@
                     class="w-full px-4 py-3 rounded-xl bg-[#0d1428] border border-white/15 text-sm text-white focus:outline-none focus:border-sky-400 transition"
                   >
                     <option value="Professional Website Design">Professional Website Design</option>
+                    <option value="Web Building & App Modification">Web Building &amp; App Modification</option>
                     <option value="App Interface Redesign">App Interface Redesign</option>
                     <option value="Spreadsheets & Data Analysis">Spreadsheets &amp; Data Analysis</option>
                     <option value="Word Processing & Formatting">Word Processing &amp; Formatting</option>
@@ -1203,7 +1316,7 @@
   <!-- ========================================================================
        FOOTER
        ======================================================================== -->
-  <footer class="border-t border-white/10 py-10 px-4 sm:px-6 text-center text-xs sm:text-sm text-slate-400">
+  <footer class="border-t border-white/10 py-10 px-4 sm:px-6 text-center text-xs sm:text-sm text-slate-300">
     <div class="max-w-6xl mx-auto grid sm:grid-cols-3 gap-8 text-left mb-8"><div><h3 class="font-bold text-white mb-3">Services</h3><ul class="space-y-2"><li><a class="hover:text-sky-300" href="#skills">Website design</a></li><li><a class="hover:text-sky-300" href="#skills">App redesign</a></li><li><a class="hover:text-sky-300" href="#skills">Office &amp; ICT work</a></li></ul></div><div><h3 class="font-bold text-white mb-3">Explore</h3><ul class="space-y-2"><li><a class="hover:text-sky-300" href="#about">About me</a></li><li><a class="hover:text-sky-300" href="#books">My books</a></li><li><a class="hover:text-sky-300" href="#showcase">Work showcase</a></li><li><a class="hover:text-sky-300" href="#faq">FAQ</a></li></ul></div><div><h3 class="font-bold text-white mb-3">Get in touch</h3><ul class="space-y-2"><li><a class="hover:text-sky-300" href="tel:+256700125237">0700125237</a></li><li><a class="hover:text-sky-300" href="mailto:atukwatse.trustee@gmail.com">atukwatse.trustee@gmail.com</a></li><li><a class="hover:text-sky-300" href="https://instagram.com/atukwatse_trustee">@atukwatse_trustee</a></li></ul></div></div>
     <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
       <p class="font-medium text-slate-300">
@@ -1227,7 +1340,7 @@
     role="dialog"
     aria-modal="true"
   >
-    <div class="liquid-glass rounded-[2rem] max-w-lg w-full p-6 sm:p-8 relative animate-[fadeIn_0.25s_ease]">
+    <div class="liquid-glass rounded-[2rem] max-w-lg w-full p-6 sm:p-8 relative modal-in">
       <button
         type="button"
         id="closeModalBtn"
@@ -1245,7 +1358,7 @@
       <h3 id="modalTitle" class="font-display font-extrabold text-2xl text-white mb-2">
         Book Title
       </h3>
-      <p class="text-xs text-slate-400 mb-4">Authored by ATUKWATSE SAMUEL TRUSTEE</p>
+      <p class="text-xs text-slate-300 mb-4">Authored by ATUKWATSE SAMUEL TRUSTEE</p>
       <p id="modalDescription" class="text-sm sm:text-base text-slate-200 leading-relaxed mb-6">
         Book description goes here.
       </p>
@@ -1284,6 +1397,27 @@
        ======================================================================== -->
   <script>
     // Set Dynamic Copyright Year
+    // Site background photo: reuse the portrait already embedded in the hero.
+    // To use a different photo, replace this with: setProperty('--site-photo', 'url("your-photo.jpg")')
+    const heroPhoto = document.querySelector('#heroTiltCard img');
+    if (heroPhoto) {
+      document.documentElement.style.setProperty('--site-photo', `url("${heroPhoto.src}")`);
+    }
+
+    // Uganda-inspired background for every card, matched to its topic
+    const ugThemes = ['flag', 'weave', 'bark', 'lake', 'mountain', 'savanna'];
+    const skillThemes = ['flag', 'weave', 'bark', 'lake', 'mountain', 'savanna', 'flag'];
+    const categoryThemes = { web: 'flag', data: 'weave', docs: 'bark' };
+    const skillCards = [...document.querySelectorAll('#skills article')];
+    document.querySelectorAll('.liquid-glass-interactive').forEach((card, i) => {
+      let theme;
+      if (skillCards.includes(card)) theme = skillThemes[skillCards.indexOf(card)];
+      else if (card.dataset.category) theme = categoryThemes[card.dataset.category];
+      else if (card.closest('#books')) theme = 'savanna';
+      else theme = ugThemes[i % ugThemes.length];
+      card.classList.add('ug-card', 'ug-' + theme);
+    });
+
     document.getElementById('currentYear').textContent = new Date().getFullYear();
 
     // ------------------------------------------------------------------------
@@ -1297,6 +1431,7 @@
     mobileMenuBtn.addEventListener('click', () => {
       const isHidden = mobileDrawer.classList.contains('hidden');
       mobileDrawer.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
       menuIconOpen.classList.toggle('hidden', isHidden);
       menuIconClose.classList.toggle('hidden', !isHidden);
     });
@@ -1308,6 +1443,40 @@
         menuIconClose.classList.add('hidden');
       });
     });
+
+
+    // ------------------------------------------------------------------------
+    // Name pill: large bar at the top; docks as a compact bar at the bottom
+    // while scrolling down, and returns to the top when scrolling up.
+    // ------------------------------------------------------------------------
+    const siteHeader = document.querySelector('header');
+    let lastScrollY = window.scrollY;
+    let navTicking = false;
+
+    function setNavDocked(docked) {
+      if (siteHeader.classList.contains('is-docked') === docked) return;
+      siteHeader.classList.toggle('is-docked', docked);
+      mobileDrawer.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      siteHeader.classList.remove('nav-swap');
+      void siteHeader.offsetWidth;
+      siteHeader.classList.add('nav-swap');
+    }
+
+    window.addEventListener('scroll', () => {
+      if (navTicking) return;
+      navTicking = true;
+      requestAnimationFrame(() => {
+        const y = window.scrollY;
+        if (y < 120) setNavDocked(false);
+        else if (y > lastScrollY + 4) setNavDocked(true);
+        else if (y < lastScrollY - 4) setNavDocked(false);
+        lastScrollY = y;
+        navTicking = false;
+      });
+    }, { passive: true });
 
     // ------------------------------------------------------------------------
     // 2. Cursor-Tracking Specular Light Reflection on Liquid Glass Cards
@@ -1463,14 +1632,14 @@
       }, 3200);
     }
 
-    document.getElementById('copyPhoneBtn').addEventListener('click', () => {
-      const tempInput = document.createElement('input');
-      tempInput.value = '0700125237';
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand('copy');
-      document.body.removeChild(tempInput);
-      showToast('Phone / WhatsApp number (0700125237) copied!');
+    document.getElementById('copyPhoneBtn').addEventListener('click', async () => {
+      const phone = '0700125237';
+      try {
+        await navigator.clipboard.writeText(phone);
+        showToast('Phone / WhatsApp number (' + phone + ') copied!');
+      } catch (err) {
+        showToast('Copy unavailable. Please select the number manually.');
+      }
     });
 
     // ------------------------------------------------------------------------
